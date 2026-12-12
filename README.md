@@ -121,13 +121,6 @@ Through this project, I strengthened my understanding of:
 - Translating analytical findings into actionable business recommendations.
 - Communicating data insights through Power BI dashboards.
 
-## 🔮 Future Improvements
-
-- Build and evaluate machine learning classification models to predict customer churn.
-- Perform feature engineering to identify important churn indicators.
-- Compare model performance using appropriate evaluation metrics.
-- Develop more targeted customer retention strategies using predictive insights.
-
 ---
 
 **Project Focus:** Data Analytics | Customer Behaviour Analysis | Exploratory Data Analysis | Customer Segmentation | Business Intelligence
