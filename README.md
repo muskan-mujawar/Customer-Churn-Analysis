@@ -104,7 +104,8 @@ The project also includes an interactive Power BI dashboard for visualizing cust
 
 ![Customer Churn Dashboard](https://github.com/muskan-mujawar/Customer-Churn-Analysis/blob/main/Bank%20Customer%20Analysis.png)
 
-`![Churn Analysis Dashboard](images/churn-analysis-dashboard.png)`
+
+![Churn Analysis Dashboard](https://github.com/muskan-mujawar/Customer-Churn-Analysis/blob/main/Bank%20Customer%20churn%20Analysis.png)
 
 ## 💡 What I Learned
 
