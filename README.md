@@ -101,11 +101,8 @@ The project also includes an interactive Power BI dashboard for visualizing cust
 
 **Dashboard Preview:**
 
-Add your Power BI dashboard screenshots here.
 
-Example:
-
-`![Customer Churn Dashboard](images/customer-churn-dashboard.png)`
+![Customer Churn Dashboard](https://github.com/muskan-mujawar/Customer-Churn-Analysis/blob/main/Bank%20Customer%20Analysis.png)
 
 `![Churn Analysis Dashboard](images/churn-analysis-dashboard.png)`
 
